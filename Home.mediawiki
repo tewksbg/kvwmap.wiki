@@ -1,0 +1,64 @@
+__NOTOC__
+{|width="95%"| align="center"|
+| align=left valign=top width="65%"|
+{|
+| valign="top" width="100%"|
+|-
+|
+
+<!--div style="position:absolute; top:60px; left:420px; z-index:20; background-color:white;">[[Bild:geburtstag.jpg]]
+<br>
+<span style="font-size:150%; color:crimson;">Alles Gute zum Geburtstag! ;-)</span>
+</div>
+<!-- Zum Geburtstag!!! >
+-->
+<!-- Weihnachts- und Neujahrswünsche:>
+<div style="position:absolute; top:60px; left:40px; z-index:20;">[[Bild:Umzug.gif]]</div>
+-->
+{{Kasten1|
+BGCOLOR1 = #AACDF0|
+BORDERCOLOR1 = #AAC8FF|
+UEBERSCHRIFT = <span style="font-size:110%;">Herzlich Willkommen auf der Webseite von kvwmap!</span>|
+BGCOLOR2 = #FFFFFF|
+BORDERCOLOR2 = #AAC8FF|
+TEXTCOLOR = #6464AA|
+LINK1 = [[Was ist kvwmap?|Was ist kvwmap?]]|
+LINK2 = [[Dokumentation#Funktionalit.C3.A4t_im_Client|Funktionalitäten]]|
+LINK3 = [[Screenshots]]|
+LINK4 = [[kvwmap:Hilfe|Hilfe]]|
+LINK5 = [[Kvwmapping|Forum kvwmap]]|
+LINK6 = [[HowTo-Liste|HowTos]]|
+LINK7 = [[kvwmap-Nutzer|kvwmap-Nutzer]]|
+LINK8 = [[Spezial:Recentchanges|Letzte Änderungen]]|
+}}
+| width="10px"|&nbsp;
+|-
+|&nbsp;<div style="width: 800px;-moz-box-shadow: 10px 6px 14px #777;-webkit-box-shadow: 10px 6px 14px #777;box-shadow: 10px 10px 14px #777;">[[Bild:Kvwmap_messen.jpg|800px]]</div>
+<br>
+Zugang zum kvwmap Demo-Server ohne Login:
+
+
+::::::<div class="plainlinks" style="width: 227px; -moz-box-shadow: 16px 6px 14px #777;-webkit-box-shadow: 16px 6px 14px #777;box-shadow: 16px 10px 14px #777;">[http://www.gdi-service.de/kvwmap_demo/index.php?gast=35 http://www.kvwmap.de/Kvwmapdemo.png]</div>
+
+
+Benutzer des Internet Explorers benötigen bis zur Version 10 das [http://www.adobe.com/devnet/svg/adobe-svg-viewer-download-area.html SVG-Plugin] und müssen die sog. "''Kompatibilitätsansicht''" einschalten. Ab Version 11 ist das nicht mehr nötig. Alle anderen gängigen Browser funktionieren problemlos.
+
+|}
+| align=left valign=top width="35%"|
+{|
+| valign="top"|
+|-
+|
+{{Kasten3|
+BGCOLOR1 = #CD5A5A|
+BORDERCOLOR1 = #A03C3C|
+UEBERSCHRIFT = <span style="font-size:110%;">Aktuelles</span>|
+BGCOLOR2 = #FFFFFF|
+BORDERCOLOR2 = #A03C3C|
+TEXTCOLOR = #A03C3C|
+VORLAGE = Aktuelles|
+}}
+|}
+|}
+__NOTOC__
+__NOEDITSECTION__
